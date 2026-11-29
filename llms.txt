@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [Websites for CA firms and tax consultants: what to include (and the ICAI rules)](https://thegraphikk.com/blog/ca-firm-website-india): What a chartered accountant or tax consultant's website should include, how ICAI's website guidelines shape the content, and how to be found by local businesses searching for accounting help.
 - [How to write website content that turns visitors into enquiries](https://thegraphikk.com/blog/website-content-that-converts): A simple approach to writing home, service and about pages for a small business website: lead with the customer, be specific, show proof, answer objections and make the next step obvious.
 - [Real estate websites in India: features that actually bring enquiries](https://thegraphikk.com/blog/real-estate-website-india): What builders, developers and property consultants in India need on their website: project pages, RERA details, floor plans, pricing, site-visit booking and fast lead follow-up.
 - [Website launch checklist: 25 things to check before going live](https://thegraphikk.com/blog/website-launch-checklist): A practical pre-launch checklist for small business websites: content, forms, mobile, speed, SEO basics, analytics, legal pages and the things people forget until a customer points them out.
