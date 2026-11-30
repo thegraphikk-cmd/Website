@@ -76,6 +76,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### E-commerce
 
+- [Product photos for your online store: a phone-only guide](https://thegraphikk.com/blog/product-photos-with-phone): How to take clean, consistent product photos for your online store using just a phone: light, backgrounds, angles, a simple home setup, editing, and preparing images so your store stays fast.
 - [WhatsApp catalogue vs an online store: when should you upgrade?](https://thegraphikk.com/blog/whatsapp-catalogue-vs-online-store): Selling through WhatsApp Business and Instagram works until it doesn't. The signs you've outgrown manual orders, what an online store changes, and how to keep WhatsApp at the centre.
 - [Shipping for small online stores in India: aggregators, couriers and costs](https://thegraphikk.com/blog/shipping-for-online-store-india): How small Indian online stores ship orders: aggregators like Shiprocket vs direct courier accounts, how shipping is priced (weight slabs, volumetric weight, zones, COD fees) and how to set shipping charges.
 - [Amazon, Flipkart or your own website: where should your brand sell?](https://thegraphikk.com/blog/sell-on-amazon-or-own-website-india): Marketplaces vs your own online store for Indian brands: fees, control, customer data, traffic and margins, and why most growing brands end up doing both.
