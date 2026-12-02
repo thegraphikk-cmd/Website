@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [Gym and fitness studio websites: getting more trial sign-ups](https://thegraphikk.com/blog/gym-fitness-website): What a gym, yoga or fitness studio website needs to turn visitors into trial bookings: clear pricing, schedules, trainer profiles, real photos, a free-trial offer and local SEO.
 - [Websites for CA firms and tax consultants: what to include (and the ICAI rules)](https://thegraphikk.com/blog/ca-firm-website-india): What a chartered accountant or tax consultant's website should include, how ICAI's website guidelines shape the content, and how to be found by local businesses searching for accounting help.
 - [How to write website content that turns visitors into enquiries](https://thegraphikk.com/blog/website-content-that-converts): A simple approach to writing home, service and about pages for a small business website: lead with the customer, be specific, show proof, answer objections and make the next step obvious.
 - [Real estate websites in India: features that actually bring enquiries](https://thegraphikk.com/blog/real-estate-website-india): What builders, developers and property consultants in India need on their website: project pages, RERA details, floor plans, pricing, site-visit booking and fast lead follow-up.
@@ -77,6 +78,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### E-commerce
 
+- [Legal pages every Indian online store needs (privacy, refunds, shipping, terms)](https://thegraphikk.com/blog/online-store-legal-pages-india): The policy pages an Indian online store should publish: privacy, terms, refund and returns, shipping, contact and grievance details, why payment gateways ask for them, and what each should say.
 - [Product photos for your online store: a phone-only guide](https://thegraphikk.com/blog/product-photos-with-phone): How to take clean, consistent product photos for your online store using just a phone: light, backgrounds, angles, a simple home setup, editing, and preparing images so your store stays fast.
 - [WhatsApp catalogue vs an online store: when should you upgrade?](https://thegraphikk.com/blog/whatsapp-catalogue-vs-online-store): Selling through WhatsApp Business and Instagram works until it doesn't. The signs you've outgrown manual orders, what an online store changes, and how to keep WhatsApp at the centre.
 - [Shipping for small online stores in India: aggregators, couriers and costs](https://thegraphikk.com/blog/shipping-for-online-store-india): How small Indian online stores ship orders: aggregators like Shiprocket vs direct courier accounts, how shipping is priced (weight slabs, volumetric weight, zones, COD fees) and how to set shipping charges.
