@@ -60,6 +60,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### SEO & performance
 
+- [Google Ads or SEO: which should a small Indian business start with?](https://thegraphikk.com/blog/google-ads-vs-seo): How Google Ads and SEO differ in cost, speed and long-term value for small businesses in India, when each makes sense, and how to use both without wasting your budget.
 - [Free business listings that help Chennai businesses rank locally](https://thegraphikk.com/blog/free-business-listings-chennai): The free directories and listings worth setting up for a local business in Chennai and India, why consistent name, address and phone (NAP) matters, and how to avoid listing spam.
 - [How to test your website speed (and what the scores actually mean)](https://thegraphikk.com/blog/test-website-speed): How to test your website's speed with PageSpeed Insights and Search Console, what LCP, INP and CLS mean in plain English, lab vs real-user data, and which fixes make the biggest difference.
 - [SEO for a brand-new website: what to do in the first 90 days](https://thegraphikk.com/blog/seo-for-new-website): A realistic 90-day SEO plan for a new small business website in India: getting indexed, local SEO, the pages that matter, content, links and how long results really take.
