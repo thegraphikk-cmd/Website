@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [Interior designer and architect websites: portfolio pages that win projects](https://thegraphikk.com/blog/interior-designer-website): How interior designers and architects in India can turn their website into a project-winning portfolio: case-study project pages, photography, process, budgets, and local search.
 - [Gym and fitness studio websites: getting more trial sign-ups](https://thegraphikk.com/blog/gym-fitness-website): What a gym, yoga or fitness studio website needs to turn visitors into trial bookings: clear pricing, schedules, trainer profiles, real photos, a free-trial offer and local SEO.
 - [Websites for CA firms and tax consultants: what to include (and the ICAI rules)](https://thegraphikk.com/blog/ca-firm-website-india): What a chartered accountant or tax consultant's website should include, how ICAI's website guidelines shape the content, and how to be found by local businesses searching for accounting help.
 - [How to write website content that turns visitors into enquiries](https://thegraphikk.com/blog/website-content-that-converts): A simple approach to writing home, service and about pages for a small business website: lead with the customer, be specific, show proof, answer objections and make the next step obvious.
