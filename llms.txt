@@ -80,6 +80,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### E-commerce
 
+- [Abandoned carts: how Indian online stores win back lost sales](https://thegraphikk.com/blog/abandoned-cart-recovery-india): Why shoppers abandon carts on Indian online stores, how to fix the causes in your checkout, and how to recover lost sales with email, SMS and WhatsApp reminders.
 - [Legal pages every Indian online store needs (privacy, refunds, shipping, terms)](https://thegraphikk.com/blog/online-store-legal-pages-india): The policy pages an Indian online store should publish: privacy, terms, refund and returns, shipping, contact and grievance details, why payment gateways ask for them, and what each should say.
 - [Product photos for your online store: a phone-only guide](https://thegraphikk.com/blog/product-photos-with-phone): How to take clean, consistent product photos for your online store using just a phone: light, backgrounds, angles, a simple home setup, editing, and preparing images so your store stays fast.
 - [WhatsApp catalogue vs an online store: when should you upgrade?](https://thegraphikk.com/blog/whatsapp-catalogue-vs-online-store): Selling through WhatsApp Business and Instagram works until it doesn't. The signs you've outgrown manual orders, what an online store changes, and how to keep WhatsApp at the centre.
