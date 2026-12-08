@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [7 signs your business website needs a redesign](https://thegraphikk.com/blog/signs-website-needs-redesign): How to tell whether your website needs a redesign or just a few fixes: mobile problems, slow speed, falling enquiries, outdated content, hard updates, security issues and a brand that has moved on.
 - [Interior designer and architect websites: portfolio pages that win projects](https://thegraphikk.com/blog/interior-designer-website): How interior designers and architects in India can turn their website into a project-winning portfolio: case-study project pages, photography, process, budgets, and local search.
 - [Gym and fitness studio websites: getting more trial sign-ups](https://thegraphikk.com/blog/gym-fitness-website): What a gym, yoga or fitness studio website needs to turn visitors into trial bookings: clear pricing, schedules, trainer profiles, real photos, a free-trial offer and local SEO.
 - [Websites for CA firms and tax consultants: what to include (and the ICAI rules)](https://thegraphikk.com/blog/ca-firm-website-india): What a chartered accountant or tax consultant's website should include, how ICAI's website guidelines shape the content, and how to be found by local businesses searching for accounting help.
