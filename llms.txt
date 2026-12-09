@@ -62,6 +62,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### SEO & performance
 
+- [Service area pages: how to rank in more than one city without spam](https://thegraphikk.com/blog/service-area-pages-seo): How businesses that serve several cities or areas can rank in each one: genuinely useful location pages, Google Business Profile service areas, branches, and the doorway-page mistakes to avoid.
 - [Schema markup for small businesses, in plain English](https://thegraphikk.com/blog/schema-markup-small-business): What schema markup (structured data) is, which types matter for local businesses, blogs and online stores, how it can affect your Google listing, and how to add and test it.
 - [Google Ads or SEO: which should a small Indian business start with?](https://thegraphikk.com/blog/google-ads-vs-seo): How Google Ads and SEO differ in cost, speed and long-term value for small businesses in India, when each makes sense, and how to use both without wasting your budget.
 - [Free business listings that help Chennai businesses rank locally](https://thegraphikk.com/blog/free-business-listings-chennai): The free directories and listings worth setting up for a local business in Chennai and India, why consistent name, address and phone (NAP) matters, and how to avoid listing spam.
