@@ -63,6 +63,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### SEO & performance
 
+- [Website analytics for beginners: the 5 numbers worth watching](https://thegraphikk.com/blog/website-analytics-basics): A beginner's guide to website analytics for small business owners: which tools to use, the five numbers that matter (visitors, sources, top pages, enquiries, conversion rate) and how to act on them.
 - [Service area pages: how to rank in more than one city without spam](https://thegraphikk.com/blog/service-area-pages-seo): How businesses that serve several cities or areas can rank in each one: genuinely useful location pages, Google Business Profile service areas, branches, and the doorway-page mistakes to avoid.
 - [Schema markup for small businesses, in plain English](https://thegraphikk.com/blog/schema-markup-small-business): What schema markup (structured data) is, which types matter for local businesses, blogs and online stores, how it can affect your Google listing, and how to add and test it.
 - [Google Ads or SEO: which should a small Indian business start with?](https://thegraphikk.com/blog/google-ads-vs-seo): How Google Ads and SEO differ in cost, speed and long-term value for small businesses in India, when each makes sense, and how to use both without wasting your budget.
