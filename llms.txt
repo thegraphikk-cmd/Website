@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [Who owns your website? Domain, hosting, code and content explained](https://thegraphikk.com/blog/website-ownership-explained): Many Indian businesses discover too late that they don't control their own website. What you should own (domain, hosting, admin, content, code), what to put in writing, and how to recover access.
 - [Hotel and homestay websites: getting direct bookings instead of paying OTA commissions](https://thegraphikk.com/blog/hotel-homestay-website-india): How hotels, resorts and homestays in India can win more direct bookings with their own website: booking engines, best-rate promises, photos, Google free booking links and WhatsApp.
 - [Website accessibility basics every business site should get right](https://thegraphikk.com/blog/website-accessibility-basics): Simple accessibility improvements that make your website usable by more people, including older visitors and people with disabilities: contrast, text size, alt text, headings, forms, keyboard use and captions.
 - [Website security for small businesses: backups, updates and avoiding hacks](https://thegraphikk.com/blog/website-security-backups): A practical security checklist for small business websites in India: backups, updates, passwords and two-factor login, plugins, hosting, and what to do if your site is hacked.
@@ -88,6 +89,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### E-commerce
 
+- [Product pages that sell: what every online store page should include](https://thegraphikk.com/blog/product-page-that-sells): What makes a product page convert for Indian shoppers: titles, photos, price and offers, delivery and COD info, descriptions, size guides, reviews, trust signals and a clear buy button.
 - [Abandoned carts: how Indian online stores win back lost sales](https://thegraphikk.com/blog/abandoned-cart-recovery-india): Why shoppers abandon carts on Indian online stores, how to fix the causes in your checkout, and how to recover lost sales with email, SMS and WhatsApp reminders.
 - [Legal pages every Indian online store needs (privacy, refunds, shipping, terms)](https://thegraphikk.com/blog/online-store-legal-pages-india): The policy pages an Indian online store should publish: privacy, terms, refund and returns, shipping, contact and grievance details, why payment gateways ask for them, and what each should say.
 - [Product photos for your online store: a phone-only guide](https://thegraphikk.com/blog/product-photos-with-phone): How to take clean, consistent product photos for your online store using just a phone: light, backgrounds, angles, a simple home setup, editing, and preparing images so your store stays fast.
