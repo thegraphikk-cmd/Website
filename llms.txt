@@ -66,6 +66,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### SEO & performance
 
+- [Keyword research for small businesses, with free tools](https://thegraphikk.com/blog/keyword-research-small-business): A simple way for small businesses in India to find what customers search for, using free tools like Google autocomplete, Search Console and Keyword Planner, and turn it into pages that rank.
 - [Google Business Profile posts, photos and Q&A: keeping your profile active](https://thegraphikk.com/blog/google-business-profile-posts): How to keep your Google Business Profile active with posts, offers, photos, products, services and Q&A, why it helps you stand out in local search, and a simple monthly routine.
 - [Website analytics for beginners: the 5 numbers worth watching](https://thegraphikk.com/blog/website-analytics-basics): A beginner's guide to website analytics for small business owners: which tools to use, the five numbers that matter (visitors, sources, top pages, enquiries, conversion rate) and how to act on them.
 - [Service area pages: how to rank in more than one city without spam](https://thegraphikk.com/blog/service-area-pages-seo): How businesses that serve several cities or areas can rank in each one: genuinely useful location pages, Google Business Profile service areas, branches, and the doorway-page mistakes to avoid.
