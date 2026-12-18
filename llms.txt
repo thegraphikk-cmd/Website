@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [Coaching centre and tuition websites: turning parents' searches into admissions](https://thegraphikk.com/blog/coaching-centre-website): What a coaching institute or tuition centre website needs to win admissions: courses and batches, faculty, results shown honestly, fees, demo classes, enquiry forms and local search.
 - [Who owns your website? Domain, hosting, code and content explained](https://thegraphikk.com/blog/website-ownership-explained): Many Indian businesses discover too late that they don't control their own website. What you should own (domain, hosting, admin, content, code), what to put in writing, and how to recover access.
 - [Hotel and homestay websites: getting direct bookings instead of paying OTA commissions](https://thegraphikk.com/blog/hotel-homestay-website-india): How hotels, resorts and homestays in India can win more direct bookings with their own website: booking engines, best-rate promises, photos, Google free booking links and WhatsApp.
 - [Website accessibility basics every business site should get right](https://thegraphikk.com/blog/website-accessibility-basics): Simple accessibility improvements that make your website usable by more people, including older visitors and people with disabilities: contrast, text size, alt text, headings, forms, keyboard use and captions.
