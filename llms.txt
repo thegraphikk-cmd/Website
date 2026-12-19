@@ -91,6 +91,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### E-commerce
 
+- [Selling clothes online in India: size charts, photos and fewer returns](https://thegraphikk.com/blog/selling-clothes-online-india): A practical guide for Indian fashion and ethnic-wear brands selling online: size charts, fit notes, photos, fabric details, COD and returns, exchange-first policies and store setup.
 - [Product pages that sell: what every online store page should include](https://thegraphikk.com/blog/product-page-that-sells): What makes a product page convert for Indian shoppers: titles, photos, price and offers, delivery and COD info, descriptions, size guides, reviews, trust signals and a clear buy button.
 - [Abandoned carts: how Indian online stores win back lost sales](https://thegraphikk.com/blog/abandoned-cart-recovery-india): Why shoppers abandon carts on Indian online stores, how to fix the causes in your checkout, and how to recover lost sales with email, SMS and WhatsApp reminders.
 - [Legal pages every Indian online store needs (privacy, refunds, shipping, terms)](https://thegraphikk.com/blog/online-store-legal-pages-india): The policy pages an Indian online store should publish: privacy, terms, refund and returns, shipping, contact and grievance details, why payment gateways ask for them, and what each should say.
