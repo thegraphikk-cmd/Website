@@ -68,6 +68,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### SEO & performance
 
+- [Facebook and Instagram ads for small businesses: a starter guide](https://thegraphikk.com/blog/meta-ads-small-business): How small Indian businesses can start with Meta (Facebook and Instagram) ads without wasting money: objectives, audiences, budgets, creatives, landing pages, WhatsApp ads and tracking.
 - [Internal linking: the free SEO fix most small business websites ignore](https://thegraphikk.com/blog/internal-linking-seo): What internal links are, why they help Google find and rank your pages, and a simple way to add them between service pages, blog posts and your home page, with examples.
 - [Keyword research for small businesses, with free tools](https://thegraphikk.com/blog/keyword-research-small-business): A simple way for small businesses in India to find what customers search for, using free tools like Google autocomplete, Search Console and Keyword Planner, and turn it into pages that rank.
 - [Google Business Profile posts, photos and Q&A: keeping your profile active](https://thegraphikk.com/blog/google-business-profile-posts): How to keep your Google Business Profile active with posts, offers, photos, products, services and Q&A, why it helps you stand out in local search, and a simple monthly routine.
