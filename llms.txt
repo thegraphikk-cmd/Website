@@ -94,6 +94,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### E-commerce
 
+- [Home bakers and cake shops: a website that takes orders](https://thegraphikk.com/blog/cake-shop-bakery-website): How home bakers and cake shops in India can take orders online: menus with prices, custom cake enquiries, delivery slots and areas, advance payment, FSSAI details and Instagram integration.
 - [Selling clothes online in India: size charts, photos and fewer returns](https://thegraphikk.com/blog/selling-clothes-online-india): A practical guide for Indian fashion and ethnic-wear brands selling online: size charts, fit notes, photos, fabric details, COD and returns, exchange-first policies and store setup.
 - [Product pages that sell: what every online store page should include](https://thegraphikk.com/blog/product-page-that-sells): What makes a product page convert for Indian shoppers: titles, photos, price and offers, delivery and COD info, descriptions, size guides, reviews, trust signals and a clear buy button.
 - [Abandoned carts: how Indian online stores win back lost sales](https://thegraphikk.com/blog/abandoned-cart-recovery-india): Why shoppers abandon carts on Indian online stores, how to fix the causes in your checkout, and how to recover lost sales with email, SMS and WhatsApp reminders.
