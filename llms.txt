@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [What to include in a website design contract (before you pay anything)](https://thegraphikk.com/blog/website-design-contract): The points every website agreement in India should cover: scope, pages and features, timeline, payment milestones, revisions, content, ownership, hosting, maintenance, handover and what happens if things go wrong.
 - [NGO and trust websites in India: building donor trust online](https://thegraphikk.com/blog/ngo-website-india): What an NGO, trust or foundation website in India needs to earn donor trust: impact stories, registration details (12A, 80G, CSR, FCRA where applicable), transparency, online donations and volunteering.
 - [Coaching centre and tuition websites: turning parents' searches into admissions](https://thegraphikk.com/blog/coaching-centre-website): What a coaching institute or tuition centre website needs to win admissions: courses and batches, faculty, results shown honestly, fees, demo classes, enquiry forms and local search.
 - [Who owns your website? Domain, hosting, code and content explained](https://thegraphikk.com/blog/website-ownership-explained): Many Indian businesses discover too late that they don't control their own website. What you should own (domain, hosting, admin, content, code), what to put in writing, and how to recover access.
