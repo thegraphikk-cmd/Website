@@ -70,6 +70,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### SEO & performance
 
+- [Image SEO basics: alt text, file names, sizes and WebP](https://thegraphikk.com/blog/image-seo-basics): How to optimise images on a small business website so pages load fast and images can be found in Google: file names, alt text, compression, WebP, sizing, lazy loading and captions.
 - ["Near me" searches: how to show up when customers search nearby](https://thegraphikk.com/blog/near-me-searches): How "near me" searches work on Google, why you can't just add "near me" to your pages, and what actually helps local businesses appear: Business Profile, distance, reviews, categories and website signals.
 - [Facebook and Instagram ads for small businesses: a starter guide](https://thegraphikk.com/blog/meta-ads-small-business): How small Indian businesses can start with Meta (Facebook and Instagram) ads without wasting money: objectives, audiences, budgets, creatives, landing pages, WhatsApp ads and tracking.
 - [Internal linking: the free SEO fix most small business websites ignore](https://thegraphikk.com/blog/internal-linking-seo): What internal links are, why they help Google find and rank your pages, and a simple way to add them between service pages, blog posts and your home page, with examples.
