@@ -32,6 +32,7 @@ Practical, India-specific guides from The Graphikk blog (https://thegraphikk.com
 
 ### Web design guides
 
+- [Monthly website maintenance checklist for small businesses](https://thegraphikk.com/blog/monthly-website-maintenance-checklist): A simple monthly, quarterly and yearly checklist to keep your business website secure, fast, accurate and bringing in enquiries: backups, updates, forms, content, SEO checks and renewals.
 - [Website hosting explained: shared, VPS, cloud and managed hosting](https://thegraphikk.com/blog/website-hosting-types-explained): A plain-English guide to website hosting for Indian businesses: shared, VPS, cloud, managed WordPress, hosted platforms and static hosting, what each costs and which is right for your site.
 - [Wedding photographer websites that book more shoots](https://thegraphikk.com/blog/wedding-photographer-website): How wedding and event photographers in India can turn their website into a booking tool: curated galleries, full wedding stories, packages, availability enquiries, fast image loading and SEO.
 - [What to include in a website design contract (before you pay anything)](https://thegraphikk.com/blog/website-design-contract): The points every website agreement in India should cover: scope, pages and features, timeline, payment milestones, revisions, content, ownership, hosting, maintenance, handover and what happens if things go wrong.
